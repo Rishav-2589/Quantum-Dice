@@ -11,7 +11,7 @@ A 3-qubit random number generator (0 to 7) built with Qiskit, made for the IBM Q
 ```
 pip install qiskit matplotlib
 ```
-Then open `quantum_dice.ipynb` in Jupyter or Google Colab and run all cells.
+Then open `Quantum_Dice.ipynb` in Jupyter or Google Colab and run all cells.
 
 ## Results
 ![Bar chart](results.png)
